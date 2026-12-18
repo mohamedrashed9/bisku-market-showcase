@@ -31,40 +31,54 @@ Screenshots of the **Bisku Market** website: an online neighborhood grocery stor
 
 | Desktop | Mobile |
 | --- | --- |
-| <img src="screenshots/home-desktop.jpg" alt="Home page on desktop" width="560"> | <img src="screenshots/home-mobile.jpg" alt="Home page on mobile" width="260"> |
+| <img src="screenshots/home-desktop.jpg" alt="Home page on desktop" width="620"> | <img src="screenshots/home-mobile.jpg" alt="Home page on mobile" width="180"> |
+
+<details>
+<summary><b>Full home page</b> (desktop and mobile, top to bottom)</summary>
+<br>
+
+**Desktop**
+
+<img src="screenshots/home-desktop-full.jpg" alt="Full home page on desktop" width="800">
+
+**Mobile**
+
+<img src="screenshots/home-mobile-full.jpg" alt="Full home page on mobile" width="320">
+
+</details>
 
 ### Arabic (right-to-left)
 
 | Desktop | Mobile |
 | --- | --- |
-| <img src="screenshots/home-desktop-ar.jpg" alt="Arabic home page on desktop" width="560"> | <img src="screenshots/home-mobile-ar.jpg" alt="Arabic home page on mobile" width="260"> |
-| <img src="screenshots/product-desktop-ar.jpg" alt="Arabic product page on desktop" width="560"> | <img src="screenshots/product-mobile-ar.jpg" alt="Arabic product page on mobile" width="260"> |
+| <img src="screenshots/home-desktop-ar.jpg" alt="Arabic home page on desktop" width="620"> | <img src="screenshots/home-mobile-ar.jpg" alt="Arabic home page on mobile" width="180"> |
+| <img src="screenshots/product-desktop-ar.jpg" alt="Arabic product page on desktop" width="620"> | <img src="screenshots/product-mobile-ar.jpg" alt="Arabic product page on mobile" width="180"> |
 
 ### Categories
 
 | Desktop | Mobile |
 | --- | --- |
-| <img src="screenshots/categories-desktop.jpg" alt="All categories on desktop" width="560"> | <img src="screenshots/categories-mobile.jpg" alt="All categories on mobile" width="260"> |
-| <img src="screenshots/category-desktop.jpg" alt="Category page on desktop" width="560"> | <img src="screenshots/category-mobile.jpg" alt="Category page on mobile" width="260"> |
+| <img src="screenshots/categories-desktop.jpg" alt="All categories on desktop" width="620"> | <img src="screenshots/categories-mobile.jpg" alt="All categories on mobile" width="180"> |
+| <img src="screenshots/category-desktop.jpg" alt="Category page on desktop" width="620"> | <img src="screenshots/category-mobile.jpg" alt="Category page on mobile" width="180"> |
 
 ### Product details
 
 | Desktop | Mobile |
 | --- | --- |
-| <img src="screenshots/product-desktop.jpg" alt="Product page on desktop" width="560"> | <img src="screenshots/product-mobile.jpg" alt="Product page on mobile" width="260"> |
+| <img src="screenshots/product-desktop.jpg" alt="Product page on desktop" width="620"> | <img src="screenshots/product-mobile.jpg" alt="Product page on mobile" width="180"> |
 
 ### Offers and search
 
 | Desktop | Mobile |
 | --- | --- |
-| <img src="screenshots/offers-desktop.jpg" alt="Offers page on desktop" width="560"> | <img src="screenshots/offers-mobile.jpg" alt="Offers page on mobile" width="260"> |
-| <img src="screenshots/search-desktop.jpg" alt="Search results on desktop" width="560"> | <img src="screenshots/search-mobile.jpg" alt="Search results on mobile" width="260"> |
+| <img src="screenshots/offers-desktop.jpg" alt="Offers page on desktop" width="620"> | <img src="screenshots/offers-mobile.jpg" alt="Offers page on mobile" width="180"> |
+| <img src="screenshots/search-desktop.jpg" alt="Search results on desktop" width="620"> | <img src="screenshots/search-mobile.jpg" alt="Search results on mobile" width="180"> |
 
 ### Log in
 
 | Desktop | Mobile |
 | --- | --- |
-| <img src="screenshots/login-desktop.jpg" alt="Log in page on desktop" width="560"> | <img src="screenshots/login-mobile.jpg" alt="Log in page on mobile" width="260"> |
+| <img src="screenshots/login-desktop.jpg" alt="Log in page on desktop" width="620"> | <img src="screenshots/login-mobile.jpg" alt="Log in page on mobile" width="180"> |
 
 ## Rights
 
